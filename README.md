@@ -4,7 +4,7 @@ A fan-made UEVR profile for **Firegirl: Hack 'n Splash Rescue DX**, by BamaSuper
 
 [Download the V48 UEVR profile](https://github.com/BamaSuperman/Firegirl-UEVR/raw/refs/heads/main/downloads/FireG-Win64-Shipping.zip)
 
-[Watch the 1-minute VR gameplay highlight](media/firegirl-vr-gameplay.mp4)
+[Download the 1-minute VR gameplay highlight (MP4, 8.9 MB)](https://github.com/BamaSuperman/Firegirl-UEVR/raw/refs/heads/main/media/firegirl-vr-gameplay.mp4)
 
 ## Installation
 
